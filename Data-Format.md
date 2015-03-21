@@ -109,8 +109,8 @@ egg = {
 _note:first question mark egg is red, second is green_
 ```javascript
 {
-  "maxId": 4,
-  "maxColor": 2,
+  "maxId": 11,
+  "maxColor": 5,
   "foodchain": [
     {
       "type": "family",
