@@ -2,7 +2,31 @@
 
 ```javascript
 {
+  "maxId": int,
+  "maxColorId": int,
+  "foodchain": [
+    family1, family2 ...  
+  ]
+}
 
+family = {
+  "id": int,
+  "gators":[
+    gator1 , gator2 ....
+  ],
+  "foodchain":[
+    egg1, family1, egg2, family2...  
+  ]
+}
+
+gator = {
+  "id": int,
+  "colorId": int,
+}
+
+egg = {
+  "id": int,
+  "colorId": int,
 }
 ```
 
@@ -13,11 +37,13 @@
 
 ```javascript
 {
-  "foodchain":[
+  "maxId": 4,
+  "maxColor": 2,
+  "foodchain": [
     {
       "type": "family",
       "id": 1,
-      "gators":[
+      "gators": [
         {
           "type": "gator",
           "id": 2,
@@ -29,7 +55,7 @@
           "colorId": 2
         }
       ],
-      "foodchain":[
+      "foodchain": [
         {
           "type": "egg",
           "id": 4,
@@ -47,6 +73,8 @@
 ![False](http://imgur.com/zPtz4y6.png)
 ```javascript
 {
+  "maxId": 4,
+  "maxColor": 2,
   "foodchain":[
     {
       "type": "family",
@@ -81,6 +109,8 @@
 _note:first question mark egg is red, second is green_
 ```javascript
 {
+  "maxId": 4,
+  "maxColor": 2,
   "foodchain": [
     {
       "type": "family",
