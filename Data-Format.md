@@ -26,7 +26,7 @@
 
 ======================================
 
-![False](http://imgur.com/zPtz4y6)
+![False](http://imgur.com/zPtz4y6.png)
 
 ```javascript
 {
