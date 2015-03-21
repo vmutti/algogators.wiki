@@ -166,8 +166,7 @@ _note:first question mark egg is red, second is green_
 
 ==========================================================
 
-![AND]
-_note:first question mark egg is red, second is green_
+##AND
 ```javascript
 [
   {
