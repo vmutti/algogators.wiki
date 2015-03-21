@@ -45,7 +45,6 @@
 ======================================
 
 ![False](http://imgur.com/zPtz4y6.png)
-
 ```javascript
 {
   "foodchain":[
@@ -79,3 +78,74 @@
 ==========================================================
 
 ![NOT](http://imgur.com/oyPkzZx.png)
+_note:first question mark egg is red, second is green_
+```javascript
+{
+  "foodchain": [
+    {
+      "type": "family",
+      "id": 1,
+      "gators": [
+        {
+          "type": "gator",
+          "id": 2,
+          "colorId": 1
+        }
+      ],
+      "foodchain": [
+        {
+          "type": "egg",
+          "id": 3,
+          "colorId": 1
+        },
+        {
+          "type": "family",
+          "id": 4,
+          "gators": [
+            {
+              "type": "gator",
+              "id": 6,
+              "colorId": 2
+            },
+            {
+              "type": "gator",
+              "id": 7,
+              "colorId": 3
+            }
+          ],
+          "foodchain": [
+            {
+              "type": "egg",
+              "id": 8,
+              "colorId": 3
+            }
+          ]
+        },
+        {
+          "type": "family",
+          "id": 5,
+          "gators": [
+            {
+              "type": "gator",
+              "id": 9,
+              "colorId": 4
+            },
+            {
+              "type": "gator",
+              "id": 10,
+              "colorId": 5
+            }
+          ],
+          "foodchain": [
+            {
+              "type": "egg",
+              "id": 11,
+              "colorId": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
