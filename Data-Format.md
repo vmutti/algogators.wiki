@@ -1,3 +1,12 @@
+# Format
+
+```javascript
+{
+
+}
+```
+
+
 # Examples
 ======================================
 ![True](http://i.imgur.com/DX9gUW0.png)
