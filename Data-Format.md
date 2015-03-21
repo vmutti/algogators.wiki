@@ -33,7 +33,7 @@
         {
           "type": "egg",
           "id": 4,
-          "colorId": 2
+          "colorId": 1
         }
       ]
     }
