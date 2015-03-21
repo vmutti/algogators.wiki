@@ -48,21 +48,29 @@
 
 ```javascript
 {
-  "id": 1,
-  "gators":[
+  "foodchain":[
     {
-      "id": 2,
-      "color": 1
-    },
-    {
-      "id": 3,
-      "color": 2
-    }
-  ],
-  "eggs":[
-    {
-      "id": 4,
-      "color":2
+      "type": "family",
+      "id": 1,
+      "gators":[
+        {
+          "type": "gator",
+          "id": 2,
+          "colorId": 1
+        },
+        {
+          "type": "gator",
+          "id": 3,
+          "colorId": 2
+        }
+      ],
+      "foodchain":[
+        {
+          "type": "egg",
+          "id": 4,
+          "colorId": 2
+        }
+      ]
     }
   ]
 }
