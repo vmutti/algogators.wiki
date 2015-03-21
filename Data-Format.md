@@ -1,0 +1,23 @@
+![Truth](http://i.imgur.com/DX9gUW0.png)
+
+```javascript
+{
+  "id": 1,
+  "gators":[
+    {
+      "id": 2,
+      "color": 1
+    },
+    {
+      "id": 3,
+      "color": 2
+    }
+  ],
+  "eggs":[
+    {
+      "id": 4,
+      "color":2
+    }
+  ]
+}
+```
